@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desarrollo de webs modernas</title>
+  <link rel="stylesheet" type="text/css" href="diseño.css">
+</head>
+<body>
+<header>
+    <nav>
+        <div class="logo">Desarrollo Web Moderno</div>
+    </nav>
+</header>
+  
+  <!--galaria de imagenes -->
+  <div class="shape"></div>
+  <div class="container-gallery">
+    <div class="gallery">
+      <figure><img src="images/img1.jpg"></figure>
+      <figure><img src="images/img2.jpg"></figure>
+      <figure><img src="images/img3.jpg"></figure>
+      <figure><img src="images/img4.jpg"></figure>
+      <figure><img src="images/img5.jpg"></figure>
+      <figure><img src="images/img6.jpg"></figure>
+      <figure><img src="images/img7.jpg"></figure>
+      <figure><img src="images/img8.jpg"></figure>
+      <figure><img src="images/img9.jpg"></figure>
+    </div>
+  </div>
+
+  <script src="js/jquery.js"></script>
+  <script src="js/script.js"></script>
+
+  <!-- Contenido principal -->
+  <div class="contenido">
+    <h1>Desarrollo de web modernas</h1>
+
+    <div class="bio-container">
+      <div class="author-image-container">
+        <img src="images/Desarrolladoresweb.png" alt="Historiador" class="author-image" onclick="openModal('historiador.jpg')">
+      </div>
+      <div class="bio-text">
+        <p>El desarrollo web ha evolucionado a un ritmo vertiginoso en los últimos años.</p>
+        <p>Lo que antes era un simple conjunto de páginas HTML estáticas se ha transformado en un ecosistema complejo y dinámico de aplicaciones web interactivas, experiencias de usuario sofisticadas y tecnologías de vanguardia.</p>
+        <p>Para los desarrolladores de hoy, mantenerse al día con las últimas tendencias y dominar las herramientas esenciales es crucial para construir sitios web y aplicaciones que no solo sean funcionales, sino también atractivos, accesibles y optimizados para el rendimiento.</p>
+      </div>
+    </div>
+
+    <video controls width="350" height="250">
+      <source src="images/videoplayback.mp4" type="video/mp4">
+    </video>
+
+     <div style="text-align: center; margin: 30px 0;">
+      <audio controls style="width: 350px; display: block; margin: 10px auto;">
+        <source src="sonido.mp3" type="audio/mpeg">
+      </audio>
+    </div>
+
+    <h1>Pilares del desarrollo web moderno</h1>
+    
+    <div class="books-list">
+      <!-- Frontend -->
+      <div class="book-item">
+        <input type="checkbox" id="book-hist1" class="book-toggle">
+        <label for="book-hist1" class="book-header">
+          <img src="images/frontend.png" alt="Breve Historia del Mundo" class="book-cover" onclick="openModal('images/frontend.png')">
+          <h2 class="book-title">Frontend</h2>
+        </label>
+        <div class="book-synopsis">
+          <p>El frontend se refiere a la parte del sitio web o aplicación con la que interactúa directamente el usuario. 
+            Incluye el diseño visual, la interfaz de usuario (UI) y la experiencia de usuario (UX). Las tecnologías clave del frontend 
+            incluyen HTML, CSS y JavaScript, junto con frameworks y librerías como React, Angular y Vue.js.</p>
+          <h2 class="book-title">Tecnologías Clave del Frontend</h2>
+          <div class="contenedor-columnas">
+            <div class="columna">HTML (HyperText Markup Language)
+              <p> Es el lenguaje de marcado estándar para crear la estructura de las páginas web. HTML proporciona los elementos y etiquetas 
+                que definen el contenido de una página, como encabezados, párrafos, imágenes, enlaces y formularios.</p>
+            </div>
+            <div class="columna">CSS (Cascading Style Sheets)
+              <p> Se utiliza para controlar la presentación y el estilo visual de las páginas web. CSS permite definir 
+                aspectos como los colores, las fuentes, el diseño, la disposición de los elementos y las animaciones.</p>
+            </div>
+            <div class="columna">JavaScript
+              <p> Es un lenguaje de programación versátil que se utiliza para agregar interactividad y dinamismo a las páginas web. JavaScript permite manipular el 
+                contenido de la página, responder a eventos del usuario, realizar peticiones a servidores y crear efectos visuales.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Backend -->
+      <div class="book-item">
+        <input type="checkbox" id="book-hist2" class="book-toggle">
+        <label for="book-hist2" class="book-header">
+          <img src="images/backend.jpg" alt="Las Venas Abiertas de América Latina" class="book-cover" onclick="openModal('images/backend.jpg')">
+          <h2 class="book-title">Backend</h2>
+        </label>
+        <div class="book-synopsis">
+          <p>El backend es el "detrás de escena" de la aplicación, donde se procesan los datos, se gestiona la lógica del negocio y se interactúa con bases de datos y otros servicios. Las tecnologías comunes del backend incluyen lenguajes de programación 
+            como Python, Java, Node.js, PHP y Ruby, así como frameworks como Django, Spring, Express.js, Laravel y Ruby on 
+            Rails.</p>
+          <div class="contenedor-columnas">
+            <div class="columna">Python
+              <p>Un lenguaje de programación de propósito general, popular para el desarrollo web debido a su sintaxis 
+                clara y concisa, y a frameworks como Django y Flask.</p>
+            </div>
+            <div class="columna">Java
+              <p>Un lenguaje de programación robusto y escalable, ampliamente
+                utilizado en el desarrollo de aplicaciones empresariales y aplicaciones web complejas, con frameworks como Spring.</p>
+            </div>
+            <div class="columna">PHP
+              <p>Un lenguaje de scripting 
+                del lado del servidor, ampliamente utilizado para el desarrollo web, especialmente con el framework Laravel.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Herramientas de Desarrollo -->
+      <div class="book-item">
+        <input type="checkbox" id="book-hist3" class="book-toggle">
+        <label for="book-hist3" class="book-header">
+          <img src="images/herramientas.jpg" alt="Armas, Gérmenes y Acero" class="book-cover" onclick="openModal('images/herramientas.jpg')">
+          <h2 class="book-title">Herramientas de Desarrollo</h2>
+        </label>
+        <div class="book-synopsis">
+          <p><strong>Bases de Datos:</strong></p>
+          <p>Relacionales: MySQL, PostgreSQL, Microsoft SQL Server.</p>
+          <p>NoSQL: MongoDB, CouchDB.</p>
+          <p><strong>Editores de Código:</strong></p>
+          <p>Visual Studio Code, Sublime Text, Atom.</p>
+          <p><strong>Sistemas de Control de Versiones:</strong></p>
+          <p>Git, GitHub, GitLab.</p>
+        </div>
+      </div>
+      
+      <!-- Tendencias Emergentes -->
+      <div class="book-item">
+        <input type="checkbox" id="book-hist4" class="book-toggle">
+        <label for="book-hist4" class="book-header">
+          <img src="images/tendencias.jpg" alt="tendencias" class="book-cover" onclick="openModal('images/tendencias.jpg')">
+          <h2 class="book-title">Tendencias Emergentes en el Desarrollo Web</h2>
+        </label>
+        <div class="book-synopsis">
+          <p><strong>Aplicaciones Web Progresivas (PWA):</strong></p>
+          <p>Las PWA son aplicaciones web que pueden funcionar como aplicaciones nativas en dispositivos móviles, ofreciendo
+            características como funcionalidad sin conexión, notificaciones push y acceso al hardware del dispositivo.</p>
+          <p><strong>Desarrollo Sin Servidor (Serverless):</strong></p>
+          <p>El desarrollo sin servidor permite a los desarrolladores
+            ejecutar código sin tener que preocuparse por la gestión de servidores, lo que reduce los costos y la complejidad.</p>
+          <p><strong>Inteligencia Artificial (IA) y Aprendizaje Automático (ML):</strong></p>
+          <p> La IA y el ML se están integrando cada vez más en las aplicaciones
+            web para proporcionar funcionalidades como chatbots, recomendaciones personalizadas y análisis de datos.</p>
+        </div>
+      </div>
+      
+      <!-- Características del desarrollo web moderno -->
+      <div class="book-item">
+        <input type="checkbox" id="book-caracteristicas" class="book-toggle">
+        <label for="book-caracteristicas" class="book-header">
+          <img src="images/gif.gif" alt="Características del desarrollo web" class="book-cover" onclick="openModal('images/gif.gif')">
+          <h2 class="book-title">Características del Desarrollo Web Moderno</h2>
+        </label>
+        <div class="book-synopsis">
+          <p><strong>Diseño responsive:</strong> La adaptabilidad a diferentes tamaños de pantalla es fundamental, desde computadoras de escritorio hasta teléfonos móviles.</p>
+          <p><strong>Uso de frameworks:</strong> Se emplean herramientas modernas como React o Angular para simplificar el desarrollo, crear componentes reutilizables y construir aplicaciones complejas de manera más eficiente.</p>
+          <p><strong>Simplicidad y usabilidad:</strong> Los diseños son más limpios y minimalistas, priorizando la facilidad de navegación y la claridad del contenido para que el usuario encuentre la información que busca sin dificultad.</p>
+          <p><strong>Rendimiento optimizado:</strong> Las webs modernas cargan rápidamente y ofrecen una experiencia fluida, utilizando técnicas como lazy loading y optimización de assets.</p>
+          <p><strong>Accesibilidad:</strong> Se diseñan pensando en todos los usuarios, incluyendo aquellos con discapacidades, cumpliendo con estándares WCAG.</p>
+        </div>
+      </div>
+
+      <div class="book-item">
+        <input type="checkbox" id="book-ventajas-desventajas" class="book-toggle">
+        <label for="book-ventajas-desventajas" class="book-header">
+          <img src="images/ventajas.jpg" alt="Ventajas y Desventajas del Desarrollo Web Moderno" class="book-cover" onclick="openModal('images/ventajas.jpg')">
+          <h2 class="book-title">Ventajas y Desventajas del Desarrollo Web Moderno</h2>
+        </label>
+        <div class="book-synopsis">
+          <!-- Ventajas -->
+          <p><strong>Ventajas</strong></p>
+          <p><strong>Accesibilidad:</strong> Las aplicaciones web se pueden usar desde cualquier dispositivo con un navegador web, ya que no ocupan espacio en el disco duro y no requieren instalación.</p>
+          <p><strong>Actualizaciones sencillas:</strong> Los usuarios siempre acceden a la última versión de la aplicación a través de una URL, lo que elimina la necesidad de actualizaciones manuales.</p>
+          <p><strong>Flexibilidad y escalabilidad:</strong> Permite que los empleados trabajen desde cualquier lugar con acceso a Internet y puede adaptarse fácilmente a nuevas funcionalidades y al crecimiento del proyecto.</p>
+          
+          <!-- Desventajas -->
+          <p><strong>Desventajas</strong></p>
+          <p><strong>Dependencia de Internet:</strong> La aplicación no funciona sin una conexión a Internet estable, lo cual puede ser un problema en áreas con conectividad limitada.</p>
+          <p><strong>Riesgos de seguridad:</strong> Las aplicaciones web son vulnerables a amenazas como la piratería, el malware y las violaciones de datos, lo que exige medidas de seguridad sólidas.</p>
+          <p><strong>Limitaciones de rendimiento:</strong> La velocidad y el rendimiento pueden verse afectados por factores como la latencia de la red, la carga del servidor y las capacidades del dispositivo del usuario.</p>
+        </div>
+      </div>
+    </div>
+    
+  <!-- Pie de página -->
+  <footer>
+    <p>&copy; 2025 Desarrollo Web Moderno | 
+      <a href="#" class="footer-btn">Todos los derechos reservados</a> 
+    </p>
+  </footer>
+
+  <!-- Modal para imágenes ampliadas -->
+  <div id="imageModal" class="modal">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <img class="modal-content" id="modalImage">
+  </div>
+
+  <script>
+    // Función para abrir el modal con la imagen ampliada
+    function openModal(imageSrc) {
+      const modal = document.getElementById('imageModal');
+      const modalImg = document.getElementById("modalImage");
+      
+      modal.style.display = "block";
+      modalImg.src = imageSrc;
+    }
+
+    // Función para cerrar el modal
+    function closeModal() {
+      document.getElementById('imageModal').style.display = "none";
+    }
+
+    // Cerrar el modal al hacer clic fuera de la imagen
+    window.onclick = function(event) {
+      const modal = document.getElementById('imageModal');
+      if (event.target == modal) {
+        modal.style.display = "none";
+      }
+    }
+
+    // Cerrar con tecla ESC
+    document.onkeydown = function(evt) {
+      evt = evt || window.event;
+      if (evt.keyCode == 27) {
+        closeModal();
+      }
+    };
+  </script>
+</body>
+</html>
